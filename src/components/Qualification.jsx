@@ -9,7 +9,7 @@ export default function Qualification() {
   return (
     <section id="qualification" className="section">
       <Container>
-        <Title title="Education" sub="My academic journey" />
+        <Title title={tab} sub={tab === "Education" ? "My academic journey" : "My professional experience"} />
         <div className="flex justify-center gap-2">
           {["Education", "Experience"].map((t) => (
             <button key={t} onClick={() => setTab(t)} className={`btn ${tab === t ? "" : "btn-o"}`}>{t}</button>

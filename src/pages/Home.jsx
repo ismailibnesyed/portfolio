@@ -8,6 +8,7 @@ import Projects from "../components/Projects";
 import Reviews from "../components/Reviews";
 import Contact from "../components/Contact";
 import About from "../components/About";
+import Certificates from "../components/Certificates";
 
 export default function Home() {
   return (
@@ -25,6 +26,7 @@ export default function Home() {
         <Reviews />
         <Contact />
         <About />
+        <Certificates />
       </main>
     </PageLayout>
   );

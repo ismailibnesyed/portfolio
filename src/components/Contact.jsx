@@ -93,11 +93,11 @@ export default function Contact() {
   };
 
   return (
-    <section className="section">
+    <section id="contact" className="section">
       <Container>
         <Title title="Get in Touch" sub="Contact me" />
         <div className="grid gap-6 md:grid-cols-[1fr_1.2fr]">
-          <div id="contact" className="grid content-start grid-cols-1 gap-3 min-[420px]:grid-cols-2">
+          <div className="grid content-start grid-cols-1 gap-3 min-[420px]:grid-cols-2">
             {contactCards.map((c) => (
               <a key={c.title} href={c.url} target={c.external ? "_blank" : undefined} rel={c.external ? "noreferrer" : undefined} className="card text-center text-xs flex flex-col gap-1.5 hover:border-ac">
                 <span className="w-8 h-8 rounded-lg mx-auto grid place-items-center" style={{ background: c.color }}><c.icon /></span>

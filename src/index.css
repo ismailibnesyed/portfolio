@@ -138,6 +138,12 @@ button {
   transition: filter 0.2s, transform 0.2s;
 }
 
+/* Hero gradient utility — Tailwind v4 bg-(--var) maps to background-color,
+   not background-image, so use an explicit class for gradient backgrounds. */
+.bg-hero-gradient {
+  background-image: var(--hero-gradient);
+}
+
 .bg-shell {
   background: var(--bg-shell);
 }

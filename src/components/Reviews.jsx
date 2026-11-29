@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { reviews as sampleReviews } from "../data/data";
 import Container from "./Container";
@@ -8,17 +8,26 @@ import Title from "./Title";
 export default function Reviews() {
   const reviews = sampleReviews;
   const [activeIndex, setActiveIndex] = useState(0);
+  const timerRef = useRef(null);
 
-  useEffect(() => {
-    if (reviews.length < 2) return undefined;
-    const timer = window.setInterval(() => {
+  const startTimer = useCallback(() => {
+    if (timerRef.current) window.clearInterval(timerRef.current);
+    if (reviews.length < 2) return;
+    timerRef.current = window.setInterval(() => {
       setActiveIndex((index) => (index + 1) % reviews.length);
     }, 5000);
-    return () => window.clearInterval(timer);
   }, [reviews.length]);
+
+  useEffect(() => {
+    startTimer();
+    return () => {
+      if (timerRef.current) window.clearInterval(timerRef.current);
+    };
+  }, [startTimer]);
 
   const showReview = (index) => {
     setActiveIndex((index + reviews.length) % reviews.length);
+    startTimer(); // reset the auto-advance timer on manual selection
   };
   const visibleReviews = [-1, 0, 1].map((offset) => ({
     review: reviews[(activeIndex + offset + reviews.length) % reviews.length],

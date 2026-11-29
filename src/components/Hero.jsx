@@ -33,7 +33,7 @@ export default function Hero() {
           {/* =====================================================
               LEFT SIDE
           ====================================================== */}
-          <div className="relative z-10 order-1 min-w-0 pt-4 sm:pt-8 lg:pt-12">
+          <div className="relative z-10 order-1 min-w-0 pt-14 sm:pt-8 lg:pt-12">
 
             {/* ================= AVAILABLE BADGE ================= */}
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-ac/30 bg-ac/5 px-3 py-1.5 text-xs text-ac backdrop-blur-sm">
@@ -46,7 +46,7 @@ export default function Hero() {
             <h1 className="max-w-2xl text-[clamp(2.25rem,9vw,3.375rem)] font-bold leading-[1.05] tracking-tight">
               Hi, I'm
 
-              <span className="mt-2 block bg-(--hero-gradient) bg-clip-text text-transparent">
+              <span className="mt-2 block bg-hero-gradient bg-clip-text text-transparent">
                 {profile.name}
               </span>
             </h1>
@@ -145,7 +145,7 @@ export default function Hero() {
             <div className="relative z-10 h-[240px] w-[240px] p-2 sm:h-[360px] sm:w-[360px] sm:p-3 lg:h-[410px] lg:w-[410px]">
 
               {/* Gradient Border */}
-              <div className="absolute inset-0 rounded-full bg-(--hero-gradient) p-[4px]">
+              <div className="absolute inset-0 rounded-full bg-hero-gradient p-[4px]">
 
                 {/* Circular Image Container */}
                 <div className="hero-image-shell relative h-full w-full overflow-hidden rounded-full bg-shell">
@@ -188,7 +188,7 @@ export default function Hero() {
             </div>
 
             {/* Main logo */}
-            <div className="absolute bottom-[18%] left-[1%] z-30 grid h-14 w-14 place-items-center rounded-2xl border border-ac/30 bg-card p-2 shadow-xl backdrop-blur-md sm:bottom-[20%] sm:left-[2%] sm:h-16 sm:w-16">
+            <div className="absolute bottom-[25%] left-[0%] z-30 grid h-14 w-14 place-items-center rounded-2xl border border-ac/30 bg-card p-2 shadow-xl backdrop-blur-md sm:bottom-[28%] sm:left-[0%] sm:h-16 sm:w-16">
               <img src="/images/favicon.png" alt="Ismail Hossain logo" className="h-full w-full object-contain" />
             </div>
 
@@ -222,7 +222,7 @@ export default function Hero() {
             </div>
 
             {/* FastAPI */}
-            <div className="absolute bottom-[10%] left-[7%] z-30 grid h-14 w-14 place-items-center rounded-2xl border border-ac/30 bg-card text-2xl text-ac shadow-xl backdrop-blur-md sm:h-16 sm:w-16">
+            <div className="absolute bottom-[8%] left-[14%] z-30 grid h-14 w-14 place-items-center rounded-2xl border border-ac/30 bg-card text-2xl text-ac shadow-xl backdrop-blur-md sm:bottom-[9%] sm:left-[12%] sm:h-16 sm:w-16">
               <SiFastapi aria-label="FastAPI" />
             </div>
 

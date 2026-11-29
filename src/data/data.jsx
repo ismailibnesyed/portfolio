@@ -167,6 +167,6 @@ export const reviews = [
 
 export const certificates = [
   { id: "programming-recognition", title: "Certificate of Recognition", issuer: "Phitron", date: "Fall 2025–2026 · CGPA 4.0", description: "C, C++, Data Structures, and Algorithms", image: "/images/certificate03.jpg" },
-  { id: "basic-web-design", title: "Basic Web Design", issuer: "Pentanik IT", date: "30 hours · August 25, 2021", image: "/images/certificate02.webp" },
-  { id: "basic-graphics-design", title: "Basic Graphics Design", issuer: "Pentanik IT", date: "30 hours · August 4, 2021", image: "/images/certificate01.webp" },
+  { id: "basic-web-design", title: "Basic Web Design", issuer: "Pentanik IT", date: "30 hours · August 25, 2021", image: "/images/certificate01.webp" },
+  { id: "basic-graphics-design", title: "Basic Graphics Design", issuer: "Pentanik IT", date: "30 hours · August 4, 2021", image: "/images/certificate02.webp" },
 ];

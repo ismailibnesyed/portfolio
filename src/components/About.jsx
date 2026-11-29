@@ -1,5 +1,4 @@
 import { profile } from "../data/data";
-import Certificates from "./Certificates";
 import Container from "./Container";
 import Title from "./Title";
 
@@ -12,7 +11,6 @@ export default function About() {
           {profile.about}
         </p>
       </Container>
-      <Certificates />
     </section>
   );
 }
