@@ -12,7 +12,7 @@ export const profile = {
   phone: "+880 1608 591562",
   whatsapp: "8801608591562",
   photo: "/images/profile.png",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/resume_Ismail.pdf",
 };
 
 export const socials = [
@@ -36,7 +36,7 @@ export const contactCards = [
 
 export const heroStats = [["5+", "Major Projects"], ["20+", "Technologies"], ["100%", "Commitment"]];
 
-export const technologies = ["Python", "FastAPI", "Pydantic", "NumPy", "Pandas", "Matplotlib", "Docker", "Redis", "Nginx", "React",
+export const technologies = ["Python", "FastAPI", "Pydantic", "NumPy", "Pandas", "Matplotlib", "SciKit-Learn", "Tensor Flow", "Docker", "Redis", "Nginx", "React",
   "PostgreSQL", "MySQL", "Git", "JavaScript", "C++", "C", "HTML", "CSS", "Bootstrap", "Problem Solving"];
 
 export const skills = {
@@ -139,6 +139,15 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    title: "SubFlow — Subscription Billing & Customer Support Platform",
+    desc: "A multi-tenant subscription management and customer support backend built with FastAPI, SQLAlchemy, and MySQL. Features JWT role-based access control, subscription lifecycle & proration, automated invoicing with payment retries, SLA-monitored support tickets, audit logging, and role-specific dashboards.",
+    image: "public/images/saas.jpg",
+    tags: ["FastAPI", "Python", "SQLAlchemy", "MySQL", "Alembic", "JWT", "Pytest", "Docker"],
+    github: "https://github.com/ismailibnesyed/Subscription-Billing-Customer-Support-Ticketing-Platform",
+    live: "https://subscription-billing-customer-support.vercel.app",
+    gradient: "from-violet-500 to-purple-700",apiDocs: "",
+  },
   {
     title: "PowerCare (Bidyut Bondhu)", desc: "Full-stack load-shedding and power outage management system with a FastAPI backend, complaints, technicians and admin dashboard.", image: "/images/powercare.jpg",
     tags: ["FastAPI Backend", "React", "PostgreSQL"], github: "https://github.com/ismailibnesyed/Bidyut-Bondhu", live: "https://bidyut-bondhu.netlify.app/", apiDocs: "https://bidyut-bondhu.onrender.com/docs", gradient: "from-amber-500 to-amber-800"

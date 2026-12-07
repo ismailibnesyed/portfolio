@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 386" width="900" height="386">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="386" fill="url(#bg)"/>
+  <!-- Subtle grid -->
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <line x1="0" y1="96" x2="900" y2="96"/>
+    <line x1="0" y1="193" x2="900" y2="193"/>
+    <line x1="0" y1="290" x2="900" y2="290"/>
+    <line x1="225" y1="0" x2="225" y2="386"/>
+    <line x1="450" y1="0" x2="450" y2="386"/>
+    <line x1="675" y1="0" x2="675" y2="386"/>
+  </g>
+  <!-- Dashboard cards -->
+  <rect x="60" y="55" width="240" height="120" rx="14" fill="#1e293b" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="84" y="92" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" font-weight="600">MONTHLY RECURRING</text>
+  <text x="84" y="135" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="32" font-weight="700">$48,920</text>
+  <rect x="84" y="148" width="68" height="16" rx="8" fill="#10b981" fill-opacity="0.2"/>
+  <text x="95" y="160" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="600">+18.4%</text>
+
+  <rect x="330" y="55" width="240" height="120" rx="14" fill="#1e293b" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="354" y="92" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" font-weight="600">ACTIVE TENANTS</text>
+  <text x="354" y="135" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="32" font-weight="700">1,284</text>
+  <rect x="354" y="148" width="84" height="16" rx="8" fill="#8b5cf6" fill-opacity="0.2"/>
+  <text x="364" y="160" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="11" font-weight="600">99.2% SLA</text>
+
+  <rect x="600" y="55" width="240" height="120" rx="14" fill="#1e293b" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="624" y="92" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" font-weight="600">INVOICES &amp; RETRIES</text>
+  <text x="624" y="135" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="32" font-weight="700">Automated</text>
+  <rect x="624" y="148" width="76" height="16" rx="8" fill="#38bdf8" fill-opacity="0.2"/>
+  <text x="634" y="160" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11" font-weight="600">FastAPI</text>
+
+  <!-- Bottom banner -->
+  <rect x="60" y="205" width="780" height="126" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="90" y="255" fill="#ffffff" font-family="system-ui, sans-serif" font-size="30" font-weight="800">SubFlow</text>
+  <text x="90" y="288" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="16">Multi-Tenant Subscription Billing &amp; Customer Support Platform</text>
+  <rect x="90" y="302" width="140" height="4" rx="2" fill="url(#accent)"/>
+</svg>
