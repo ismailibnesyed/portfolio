@@ -142,7 +142,7 @@ export const projects = [
   {
     title: "SubFlow — Subscription Billing & Customer Support Platform",
     desc: "A multi-tenant subscription management and customer support backend built with FastAPI, SQLAlchemy, and MySQL. Features JWT role-based access control, subscription lifecycle & proration, automated invoicing with payment retries, SLA-monitored support tickets, audit logging, and role-specific dashboards.",
-    image: "public/images/saas.jpg",
+    image: "/images/saas.jpg",
     tags: ["FastAPI", "Python", "SQLAlchemy", "MySQL", "Alembic", "JWT", "Pytest", "Docker"],
     github: "https://github.com/ismailibnesyed/Subscription-Billing-Customer-Support-Ticketing-Platform",
     live: "https://subscription-billing-customer-support.vercel.app",
